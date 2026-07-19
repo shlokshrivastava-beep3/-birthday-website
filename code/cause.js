@@ -6,17 +6,17 @@
         gif: "gif1.gif"
     },
     { 
-        text: "May your day be filled with love, laughter, and endless joy. 🌸 ", 
+        text: "I promise we will be all together forever for the rest of your life. 🌸 ", 
         emoji: "💗",
         gif: "gif2.gif"
     },
     { 
-        text: "Wishing you success, happiness, and everything your heart desires. ✨ ", 
+        text: "i loveeeeeee youuuuuu alotttt and will loveeee you till i dieee akshiiiii. ✨ ", 
         emoji: "💕",
         gif: "gif1.gif"
     },
     { 
-        text: "Stay the amazing girl you are—always spreading positivity around. Have the happiest year ahead! 🥳 ", 
+        text: "thanks for giving us one more chnace, the things we have menifested will definitely come truee.  ❤️ ", 
         emoji: "🌟",
         gif: "gif2.gif"
     }

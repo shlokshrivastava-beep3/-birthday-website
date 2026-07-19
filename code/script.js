@@ -6,7 +6,7 @@ document.addEventListener('mousemove', (e) => {
 });
 
 // Typing effect for greeting
-const greetingText = "Hey You Know What! You're the most adorable human i ever met! 💖";
+const greetingText = "Hey You Know What! You're the most adorable girl and you meant to be love and i loveee youuuu alotttttt! 💖";
 const greetingElement = document.querySelector('.greeting');
 let charIndex = 0;
 
